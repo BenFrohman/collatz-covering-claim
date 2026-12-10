@@ -24,6 +24,17 @@ limitations under the License.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23653007.svg)](https://doi.org/10.5281/zenodo.23653007) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47103861042-aebade7b/](certificates/kernel-certificate-run47103861042-aebade7b/) holds the unmodified CI artifact from [run 47103861042](https://github.com/BenFrohman/collatz-covering-claim/actions/runs/47103861042) on commit `aebade7b` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.34.0`
+- `Build completed successfully (4 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 1 theorems in 1 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 2 of 2 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43954479556) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `84aec3d`, `leanprover/lean4:v4.34.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **1 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 2 of 2 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/collatz-covering-claim/actions/runs/43938029756)).
